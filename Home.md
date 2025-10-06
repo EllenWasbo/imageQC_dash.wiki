@@ -9,4 +9,5 @@ You may use the same virtual environment as for imageQCpy.
 Change directory to the folder above the folder called src (in the imageQC_dash folder).
 ```bash
 cd <to the folder above folder src>
+pip install -e .
 ```
