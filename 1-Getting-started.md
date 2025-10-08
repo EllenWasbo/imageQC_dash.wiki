@@ -1,5 +1,5 @@
 How to start using imageQC_dash will depend on how you are planning to run the application:
-* Locally on your computer
+* [Locally on your computer](#running-locally-on-your-computer)
 * On a computer with access for multiple users
 * On intranet using MinIO buckets (not finished)
 
