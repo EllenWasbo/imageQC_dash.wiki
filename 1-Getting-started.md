@@ -46,4 +46,4 @@ Create an empty txt file called .env in the imageQC_dash folder (same folder as 
 ```bash
 IMAGEQC_CONFIG_FOLDER="...your config folder path..."
 ```
-For testing, if you do not have your own result files yet, you may use test data from. You will have to open data\config\auto_templates.yaml and search/replace all C:\Users\ellen\Documents\GitHub\imageQC_dash with the local path for your imageQC_dash folder containing tests\data.
+For testing, if you do not have your own result files yet, you may use test data from [tests/data](https://github.com/EllenWasbo/imageQC_dash/tree/main/tests/data) and specify the config folder there in your .env file. In that case, you will have to open data/config/auto_templates.yaml and search/replace all C:\Users\ellen\Documents\GitHub\imageQC_dash with the local path for your imageQC_dash folder containing tests/data.
