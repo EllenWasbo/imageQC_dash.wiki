@@ -1,4 +1,4 @@
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/iQCdash_icon128.png" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/iQCdash_icon128.png" />
 Welcome to the imageQC_dash wiki! It is under construction....
 
 Getting started:
