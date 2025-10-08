@@ -1,7 +1,7 @@
 How to start using imageQC_dash will depend on how you are planning to run the application:
 * [Locally on your computer](#running-locally-on-your-computer)
-* On a computer with access for multiple users
-* On intranet using MinIO buckets (not finished)
+* [On a computer with access for multiple users](#running-from-a-computer-with-access-for-multiple-users)
+* [On intranet using MinIO buckets](#running-with-minio-buckets) (not finished)
 
 ## Running locally on your computer
 From [Code](https://github.com/EllenWasbo/imageQC_dash) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
@@ -36,5 +36,5 @@ If imageQC_dash is to be run not locally on a computer where imageQCpy is run, y
 IMAGEQC_CONFIG_FOLDER="...your config folder path..."
 ```
 
-## Running with Minio buckets
+## Running with MinIO buckets
 .... to be continued....
