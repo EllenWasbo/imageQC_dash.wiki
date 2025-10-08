@@ -18,7 +18,8 @@ To start the dashboards and a web-application:
 conda activate viQC
 python -m imageQC_dash.imageQC_dash
 ```
-To stop the program you will need to close the cmd-window (or please tell me another way working).
+Now the dash application will run on localhost (http://127.0.0.1:8050/) unless otherwise specified in [Dash settings in imageQC](https://github.com/EllenWasbo/imageQCpy/wiki/3-Settings#automation).
+The dash application will stop running on this webpage when the cmd-window is closed. As long as the application is running you may refresh the content by refreshing the web-page.
 
 To start the dash application with less input you may create a iQCd.bat file with this content:
 ```bash
