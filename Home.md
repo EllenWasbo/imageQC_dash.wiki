@@ -9,6 +9,6 @@ It is under construction....<img src="https://github.com/EllenWasbo/wiki_images/
 
 Previously (until imageQCpy v3.2) the dash part was integrated / included in imageQC. From v3.2 it was continued as a standalone application to facilitate running the application on a server independent on running the full imageQC with its graphical userinterface.
 
-The example webpage below shows how the example dataset from 
+The example webpage below shows how the example dataset from [tests/data](https://github.com/EllenWasbo/imageQC_dash/tree/main/tests/data) displays. The tests/data folder contain a config folder for imageQC and a results folder. You may run this example by defining the tests/data/config as the config folder for imageQC_dash using .env file. Read about this in chapter Getting started.
 
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/iQCdash_example.png" />
