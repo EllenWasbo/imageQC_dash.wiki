@@ -1,7 +1,12 @@
-From [Code](https://github.com/EllenWasbo/imageQC_dash) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
+How to start using imageQC_dash will depend on how you are planning to run the application:
+* Locally on your computer
+* On a computer with access for multiple users
+* On intranet using MinIO buckets (not finished)
 
 ## Running locally on your computer
-You may use the same virtual environment as for imageQCpy.
+From [Code](https://github.com/EllenWasbo/imageQC_dash) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
+
+You may use the same virtual environment as for imageQCpy, but it is not required that imageQCpy is installed on this computer. It will only need access to the configuration files and result files for imageQCpy.
 
 Change directory to the folder above the folder called src (in the imageQC_dash folder).
 ```bash
@@ -25,7 +30,7 @@ python -m imageQC_dash.imageQC_dash
 ```
 and write iQCd.bat in cmd-window to run it.
 
-## Running from a computer without imageQC, but access to the config folder
+## Running from a computer with access for multiple users
 If imageQC_dash is to be run not locally on a computer where imageQCpy is run, you will need to locate the automation templates of imageQC with an .env file. Create an empty txt file called .env in the imageQC_dash folder containing the path to your config folder for imageQC where automation templates are saved:
 ```bash
 IMAGEQC_CONFIG_FOLDER="...your config folder path..."
