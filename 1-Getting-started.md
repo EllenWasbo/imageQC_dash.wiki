@@ -24,14 +24,6 @@ python -m imageQC_dash.imageQC_dash
 Now the dash application will run on localhost (http://127.0.0.1:8050/) unless otherwise specified in [Dash settings in imageQC](https://github.com/EllenWasbo/imageQCpy/wiki/3-Settings#automation).
 The dash application will stop running on this webpage when the cmd-window is closed. As long as the application is running you may refresh the content by refreshing the web-page.
 
-To start the dash application with less input you may create a iQCd.bat file with this content:
-```bash
-@ECHO OFF
-call activate viQC
-python -m imageQC_dash.imageQC_dash
-```
-and write iQCd.bat in cmd-window to run it.
-
 ## Running from a computer with access for multiple users
 If imageQC_dash is to be run not locally on a computer where imageQCpy is run, you will need to locate the automation templates of imageQC with an .env file. Create an empty txt file called .env in the imageQC_dash folder containing the path to your config folder for imageQC where automation templates are saved:
 ```bash
