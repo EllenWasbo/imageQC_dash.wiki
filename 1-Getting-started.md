@@ -3,10 +3,12 @@ How to start using imageQC_dash will depend on how you are planning to run the a
 * [On a computer with access for multiple users](#running-from-a-computer-with-access-for-multiple-users)
 * [On intranet using MinIO buckets](#running-with-minio-buckets) (not finished)
 
+It is not required that imageQCpy is installed where imageQC_dash is running, but imageQC_dash will need access to the configuration files and result files for imageQCpy. When running on a computer, imageQC_dash will look for the user_preferences.yaml file for imageQCpy to locate the config path, but if not found or you want to override this pointing to another config folder, you will have to specify the config folder path using a [.env file](#specifying-env-file).
+
 ## Running locally on your computer
 From [Code](https://github.com/EllenWasbo/imageQC_dash) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
 
-You may use the same virtual environment as for imageQCpy, but it is not required that imageQCpy is installed on this computer. It will only need access to the configuration files and result files for imageQCpy.
+You may use the same virtual environment as for imageQCpy.
 
 Change directory to the folder above the folder called src (in the imageQC_dash folder).
 ```bash
@@ -38,3 +40,10 @@ IMAGEQC_CONFIG_FOLDER="...your config folder path..."
 
 ## Running with MinIO buckets
 .... to be continued....
+
+## Specifying .env-file
+Create an empty txt file called .env in the imageQC_dash folder (same folder as requirements.txt). Paste this text into the .env file (of course change the path):
+```bash
+IMAGEQC_CONFIG_FOLDER="...your config folder path..."
+```
+For testing, if you do not have your own result files yet, you may use test data from. You will have to open data\config\auto_templates.yaml and search/replace all C:\Users\ellen\Documents\GitHub\imageQC_dash with the local path for your imageQC_dash folder containing tests\data.
