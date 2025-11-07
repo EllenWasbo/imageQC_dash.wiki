@@ -5,7 +5,10 @@ How to start using imageQC_dash will depend on how you are planning to run the a
 
 It is not required that imageQCpy is installed where imageQC_dash is running, but imageQC_dash will need access to the configuration files and result files for imageQCpy. When running on a computer, imageQC_dash will look for the user_preferences.yaml file for imageQCpy to locate the config path, but if not found or you want to override this pointing to another config folder, you will have to specify the config folder path using a [.env file](#specifying-env-file).
 
-## Running locally on your computer
+## Running application as .exe
+Download [exe version](https://www.dropbox.com/scl/fi/he9xqygwh94ak9uxh6noi/imageQC_dash.zip?rlkey=or44gw0pe4aq73vw39rn4nses&st=0tz6pk6s&dl=0) from dropbox. To run the application, locate imageQC_dash.exe. Open cmd.exe, change working directory to the directory with imageQC_dash.exe. Run imageQC_dash. If using a [.env file](#specifying-env-file) this file need to be located in the same directory as imageQC_dash.exe.
+
+## Running python code locally on your computer
 From [Code](https://github.com/EllenWasbo/imageQC_dash) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
 
 You may use the same virtual environment as for imageQCpy.
