@@ -1,10 +1,6 @@
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/iQCdash_icon128.png" />
 Welcome to the imageQC_dash wiki! 
 
-***
-
-It is under construction....<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/warning.png" />
-
 **imageQC_dash** is a Dash application, i.e. a web application with interactive data visualization. imageQC_dash can visualize results from constancy testing generated with automated analysis in imageQC. 
 
 Previously (until imageQCpy v3.2) the dash part was integrated / included in imageQC. From v3.2 it was continued as a standalone application to facilitate running the application on a server independent on running the full imageQC with its graphical userinterface. The application can be run locally on one computer or on a server available to many users. 
