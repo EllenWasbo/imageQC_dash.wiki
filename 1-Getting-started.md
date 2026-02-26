@@ -12,17 +12,16 @@ Download [exe version](https://www.dropbox.com/scl/fi/he9xqygwh94ak9uxh6noi/imag
 ## Running python code locally on your computer
 From [Code](https://github.com/EllenWasbo/imageQC_dash) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
 
-You may use the same virtual environment as for imageQCpy.
+You may use the same virtual environment as for imageQCpy. To get help on how to activate this environment using different software options (cmd.exe, Visual Studio Code, Anaconda, PyCharm), see [imageQC Wiki on Getting started](https://github.com/EllenWasbo/imageQCpy/wiki/1-Getting-started#create-and-activate-a-virtual-environment).
 
-Change directory to the folder above the folder called src (in the imageQC_dash folder).
+After activating the virtual environment, change directory to the folder above the folder called src (in the imageQC_dash folder).
 ```bash
-cd <to the folder above folder src>
+cd <to the folder above folder src of imageQC_dash>
 pip install -e .
 ```
 
-To start the dashboards and a web-application:
+To run the web-application (make sure that your virtual environment is activated)
 ```bash
-conda activate viQC
 python -m imageQC_dash.imageQC_dash
 ```
 Now the dash application will run on localhost (http://127.0.0.1:8050/) unless otherwise specified in [Dash settings in imageQC](https://github.com/EllenWasbo/imageQCpy/wiki/3-Settings#automation).
